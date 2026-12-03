@@ -104,16 +104,29 @@ No installation needed — open the **[FLYX Live Demo](https://kure29.github.io/
 
 ## 🤝 Infrastructure Support
 
-<p align="center">
-  <a href="https://www.vultr.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.worldvectorlogo.com/logos/vultr.svg">
-      <img src="https://cdn.worldvectorlogo.com/logos/vultr.svg" alt="Vultr" width="180" />
-    </picture>
-  </a>
-</p>
+<table>
+  <tr>
+    <td align="center" valign="middle" width="280">
+      <a href="https://www.vultr.com/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="doc/public/sponsors/vultr-dark.svg">
+          <img src="doc/public/sponsors/vultr-light.svg" alt="Vultr" width="175" />
+        </picture>
+      </a>
+    </td>
+    <td align="center" valign="middle" width="280">
+      <a href="https://ciallonet.works/aff.php?aff=215">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="doc/public/sponsors/ciallo-dark.png">
+          <img src="doc/public/sponsors/ciallo-light.png" alt="Ciallo Network" width="130" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
-Thanks to [Vultr](https://www.vultr.com/) for providing cloud infrastructure credits through its Open Source Credits Program to support the open-source development and maintenance of FLYX.
+- Thanks to [Vultr](https://www.vultr.com/) for providing cloud infrastructure credits through its Open Source Credits Program to support the open-source development and maintenance of FLYX.
+- Thanks to [Ciallo Network](https://ciallonet.works/aff.php?aff=215) for sponsoring a server for FLYX.
 
 ---
 

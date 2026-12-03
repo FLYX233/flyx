@@ -114,16 +114,29 @@ curl -L https://github.com/kure29/flyx/releases/latest/download/panel_install.sh
 
 ## 🤝 基础设施支持
 
-<p align="center">
-  <a href="https://www.vultr.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.worldvectorlogo.com/logos/vultr.svg">
-      <img src="https://cdn.worldvectorlogo.com/logos/vultr.svg" alt="Vultr" width="180" />
-    </picture>
-  </a>
-</p>
+<table>
+  <tr>
+    <td align="center" valign="middle" width="280">
+      <a href="https://www.vultr.com/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="doc/public/sponsors/vultr-dark.svg">
+          <img src="doc/public/sponsors/vultr-light.svg" alt="Vultr" width="175" />
+        </picture>
+      </a>
+    </td>
+    <td align="center" valign="middle" width="280">
+      <a href="https://ciallonet.works/aff.php?aff=215">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="doc/public/sponsors/ciallo-dark.png">
+          <img src="doc/public/sponsors/ciallo-light.png" alt="Ciallo Network" width="130" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
-感谢 [Vultr](https://www.vultr.com/) 通过其 Open Source Credits Program 为 FLYX 的开源开发与维护提供云基础设施额度支持。
+- 感谢 [Vultr](https://www.vultr.com/) 通过其 Open Source Credits Program 为 FLYX 的开源开发与维护提供云基础设施额度支持。
+- 感谢 [Ciallo Network](https://ciallonet.works/aff.php?aff=215) 为 FLYX 赞助服务器资源支持。
 
 ---
 
